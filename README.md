@@ -6,8 +6,6 @@ Aroma-Kyubey é uma ferramenta criada para a instalação de ROMs, que oferece u
 
 ## Processo de Instalação
 
-[OI](https://drive.google.com/uc?export=download&id=1nVaRRZsOsbiJXDEns3qvmuXL2XaflkPa)
-
 ### Verificação de Compatibilidade com o Modelo
 - **Incompatível**: Nenhuma ação será realizada.
 - **Compatível**: A instalação prosseguirá.
